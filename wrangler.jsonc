@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "emanuelg-dev",
+  "compatibility_date": "2026-12-01",
+  // Static site: serve the repo root as assets (exclusions in .assetsignore).
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+  // Custom domains are added at cutover, once the GitHub Pages DNS records are removed:
+  // "routes": [{ "pattern": "emanuelg.dev", "custom_domain": true }]
+}
