@@ -6,7 +6,11 @@
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
-  }
-  // Custom domains are added at cutover, once the GitHub Pages DNS records are removed:
-  // "routes": [{ "pattern": "emanuelg.dev", "custom_domain": true }]
+  },
+  "routes": [
+    { "pattern": "emanuelg.dev", "custom_domain": true },
+    { "pattern": "www.emanuelg.dev", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false
 }

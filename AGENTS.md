@@ -13,5 +13,5 @@ Then open `http://localhost:8080/` in a browser.
 ### Notes
 
 - No linting, testing frameworks, or build steps exist in this repo.
-- The site is deployed via GitHub Pages with a custom domain (`emanuelg.dev`) configured in the `CNAME` file.
+- The site is served by the Cloudflare Worker `emanuelg-dev` (static assets, config in `wrangler.jsonc`) on emanuelg.dev and www; every push to `main` deploys via GitHub Actions.
 - Any static HTTP server works for local development (Python, Node `npx serve`, etc.).
